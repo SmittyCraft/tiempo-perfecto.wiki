@@ -2,5 +2,7 @@ All schedule strings must declare what type of schedule they are (static, odd/ev
 
 Example:
 ```js
-{"scheduleType":"static","schedules":[the schedule would be inside here]}
+{"type":"static","times":[the schedule would be inside here]}
 ```
+
+The object must have a `type` attribute defined as well as a `times` attribute defined.
